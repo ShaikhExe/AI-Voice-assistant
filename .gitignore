@@ -1,0 +1,9 @@
+# Ignore the environment folder
+env/
+__pycache__/
+
+# NEVER upload API keys!
+.env
+
+# Ignore temp audio files
+apex_temp_voice.mp3
